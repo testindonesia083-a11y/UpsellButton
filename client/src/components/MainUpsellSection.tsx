@@ -19,7 +19,7 @@ export default function MainUpsellSection() {
         <div className="grid md:grid-cols-2 gap-8 items-center">
           <div className="order-2 md:order-1">
             <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4">
-              Super Kit de Atividades Bíblicas – Aumente o Engajamento das Crianças!
+              Super Kit de Atividades Bíblicas – Aumente o Aprendizado das Crianças
             </h2>
             <p className="text-muted-foreground mb-6 font-secondary">
               O Super Kit de Atividades Bíblicas contém caça-palavras, ligue os pontos, desafios, desenhos e atividades que fixam cada parábola de forma prática e divertida. Ideal para casa, escola e igreja. Torne o aprendizado mais leve e envolvente!
@@ -44,7 +44,7 @@ export default function MainUpsellSection() {
             <div className="mb-6">
               <div className="flex items-baseline gap-3">
                 <span className="text-muted-foreground line-through text-lg">De R$ 39,90</span>
-                <span className="text-3xl md:text-4xl font-bold text-primary">R$ 19,00</span>
+                <span className="text-3xl md:text-4xl font-bold text-primary">R$ 19,90</span>
                 <span className="text-sm text-muted-foreground">apenas aqui</span>
               </div>
             </div>

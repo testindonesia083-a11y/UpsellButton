@@ -8,8 +8,8 @@ import FinalCTASection from "@/components/FinalCTASection";
 export default function UpsellPage() {
   return (
     <div className="min-h-screen bg-background">
-      <ThankYouSection />
       <UrgencyBanner />
+      <ThankYouSection />
       <ProgressSection />
       <MainUpsellSection />
       <SocialProofSection />
