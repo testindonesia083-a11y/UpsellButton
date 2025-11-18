@@ -22,8 +22,8 @@ export default function FinalCTASection() {
           <cakto-upsell-accept
             bg-color="#0f7865"
             text-color="#ffffff"
-            upsell-accept-url="https://pay.cakto.com.br/h9a5nho"
-            offer-id="h9a5nho"
+            upsell-accept-url="https://pay.cakto.com.br/ipgbosc"
+            offer-id="ipgbosc"
             app-base-url="https://app.cakto.com.br"
             offer-type="upsell"
             upsell-reject-url="members_area"
